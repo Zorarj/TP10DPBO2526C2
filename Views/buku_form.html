@@ -1,0 +1,17 @@
+<div class="card">
+  <h2>{{judul_form}} Buku</h2>
+  <form method="post" action="index.php?page=buku&action=save">
+    <input type="hidden" name="id" value="{{id}}">
+    <label>Kategori</label>
+    <select name="kategori_id" required>{{options_kategori}}</select>
+    <label>Judul</label>
+    <input type="text" name="judul" value="{{judul}}" required>
+    <label>Penulis</label>
+    <input type="text" name="penulis" value="{{penulis}}" required>
+    <label>Tahun Terbit</label>
+    <input type="number" name="tahun_terbit" min="1000" max="2100" value="{{tahun_terbit}}">
+    <label>Stok</label>
+    <input type="number" name="stok" min="0" value="{{stok}}" required>
+    <div class="actions"><button class="btn" type="submit" style="width:auto">Simpan</button><a class="btn gray" href="index.php?page=buku">Batal</a></div>
+  </form>
+</div>

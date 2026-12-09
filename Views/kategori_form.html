@@ -1,0 +1,11 @@
+<div class="card">
+  <h2>{{judul_form}} Kategori</h2>
+  <form method="post" action="index.php?page=kategori&action=save">
+    <input type="hidden" name="id" value="{{id}}">
+    <label>Nama Kategori</label>
+    <input type="text" name="nama_kategori" value="{{nama_kategori}}" required>
+    <label>Deskripsi</label>
+    <textarea name="deskripsi" rows="3">{{deskripsi}}</textarea>
+    <div class="actions"><button class="btn" type="submit" style="width:auto">Simpan</button><a class="btn gray" href="index.php?page=kategori">Batal</a></div>
+  </form>
+</div>

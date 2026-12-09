@@ -1,0 +1,15 @@
+<div class="card">
+  <h2>{{judul_form}} Anggota</h2>
+  <form method="post" action="index.php?page=anggota&action=save">
+    <input type="hidden" name="id" value="{{id}}">
+    <label>Nama</label>
+    <input type="text" name="nama" value="{{nama}}" required>
+    <label>Email</label>
+    <input type="email" name="email" value="{{email}}" required>
+    <label>Telepon</label>
+    <input type="text" name="telepon" value="{{telepon}}">
+    <label>Alamat</label>
+    <textarea name="alamat" rows="3">{{alamat}}</textarea>
+    <div class="actions"><button class="btn" type="submit" style="width:auto">Simpan</button><a class="btn gray" href="index.php?page=anggota">Batal</a></div>
+  </form>
+</div>

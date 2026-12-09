@@ -1,0 +1,10 @@
+<tr>
+  <td>{{id}}</td><td>{{judul}}</td><td>{{penulis}}</td><td>{{nama_kategori}}</td><td>{{tahun_terbit}}</td><td>{{stok}}</td>
+  <td>
+    <a class="btn sm gray" href="index.php?page=buku&action=edit&id={{id}}">Edit</a>
+    <form class="inline" method="post" action="index.php?page=buku&action=delete" onsubmit="return confirm('Hapus data ini?')">
+      <input type="hidden" name="id" value="{{id}}">
+      <button class="btn sm danger" type="submit" style="width:auto">Hapus</button>
+    </form>
+  </td>
+</tr>

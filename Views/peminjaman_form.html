@@ -1,0 +1,17 @@
+<div class="card">
+  <h2>{{judul_form}} Peminjaman</h2>
+  <form method="post" action="index.php?page=peminjaman&action=save">
+    <input type="hidden" name="id" value="{{id}}">
+    <label>Anggota</label>
+    <select name="anggota_id" required>{{options_anggota}}</select>
+    <label>Buku</label>
+    <select name="buku_id" required>{{options_buku}}</select>
+    <label>Tanggal Pinjam</label>
+    <input type="date" name="tanggal_pinjam" value="{{tanggal_pinjam}}" required>
+    <label>Tanggal Kembali</label>
+    <input type="date" name="tanggal_kembali" value="{{tanggal_kembali}}">
+    <label>Status</label>
+    <select name="status">{{options_status}}</select>
+    <div class="actions"><button class="btn" type="submit" style="width:auto">Simpan</button><a class="btn gray" href="index.php?page=peminjaman">Batal</a></div>
+  </form>
+</div>

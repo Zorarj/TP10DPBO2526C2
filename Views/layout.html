@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}} - Perpustakaan</title>
+<style>
+  :root { --bg:#f6f7fb; --card:#fff; --text:#1f2937; --muted:#6b7280; --primary:#2563eb; --danger:#dc2626; --line:#e5e7eb; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,sans-serif; background:var(--bg); color:var(--text); }
+  nav { background:var(--primary); padding:0 24px; display:flex; gap:4px; align-items:center; flex-wrap:wrap; }
+  nav strong { color:#fff; margin-right:16px; padding:14px 0; }
+  nav a { color:#dbeafe; text-decoration:none; padding:14px 12px; }
+  nav a.active, nav a:hover { color:#fff; background:rgba(255,255,255,.15); }
+  main { max-width:960px; margin:24px auto; padding:0 16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:20px; }
+  .head { display:flex; justify-content:space-between; align-items:center; margin-bottom:16px; }
+  h1,h2 { margin:0; font-size:1.25rem; }
+  table { width:100%; border-collapse:collapse; }
+  th,td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--line); font-size:.92rem; }
+  th { color:var(--muted); font-weight:600; }
+  .btn { display:inline-block; padding:7px 14px; border:0; border-radius:6px; background:var(--primary); color:#fff; text-decoration:none; font-size:.88rem; cursor:pointer; }
+  .btn.gray { background:#6b7280; } .btn.danger { background:var(--danger); }
+  .btn.sm { padding:4px 10px; font-size:.8rem; }
+  form.inline { display:inline; }
+  label { display:block; margin:12px 0 4px; font-weight:600; font-size:.9rem; }
+  input, select, textarea { width:100%; padding:8px 10px; border:1px solid #d1d5db; border-radius:6px; font:inherit; }
+  .alert { padding:10px 14px; border-radius:6px; margin-bottom:16px; }
+  .alert.success { background:#dcfce7; color:#166534; } .alert.error { background:#fee2e2; color:#991b1b; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:16px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:20px; }
+  .stat b { font-size:2rem; display:block; color:var(--primary); }
+  .actions { margin-top:18px; display:flex; gap:8px; }
+</style>
+</head>
+<body>
+<nav>
+  <strong>📚 Perpustakaan</strong>
+  <a class="{{nav_home}}" href="index.php?page=home">Beranda</a>
+  <a class="{{nav_kategori}}" href="index.php?page=kategori">Kategori</a>
+  <a class="{{nav_buku}}" href="index.php?page=buku">Buku</a>
+  <a class="{{nav_anggota}}" href="index.php?page=anggota">Anggota</a>
+  <a class="{{nav_peminjaman}}" href="index.php?page=peminjaman">Peminjaman</a>
+</nav>
+<main>
+  {{flash}}
+  {{content}}
+</main>
+</body>
+</html>
